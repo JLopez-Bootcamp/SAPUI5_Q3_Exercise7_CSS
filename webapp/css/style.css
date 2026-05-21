@@ -1,0 +1,59 @@
+/* Set font style for all */
+* {
+    font-family:'Times New Roman', Times, serif;
+}
+
+/* Change color text in the Header title */
+.headerStyle .sapMTitle {
+    color:  rgb(245, 163, 11);
+    font-size:x-large;
+    font-weight: bold;
+}
+
+/* Change color of welcome text */
+.welcomeStyle {
+    color:  rgb(245, 163, 11);
+    font-size: xx-large;
+    font-weight: bold;
+}
+
+/* change the background color of the footer */
+.footerStyle.sapMOTB{
+    background-color: rgb(245, 163, 11) !important;
+}
+
+/* change the color of the text in footer buttons */
+.footerStyle .sapMBtnInner {
+    color: white !important;
+    border: 1px solid bisque !important;
+    font-weight: bold;
+}
+
+/* Change header title color of Dialog */
+.sapMDialog .sapMDialogTitle {
+    color: white !important;
+}
+
+/* Change header background color of the Dialog */
+.sapMDialog .sapMHeader-CTX {
+    background-color: rgb(245, 163, 11) !important;
+}
+
+/* Change color buttons of the Dialog */
+.sapMDialog .sapMBtnInner {
+    color: white !important;
+    border: 1px solid bisque !important;
+    font-weight: bold;
+    background-color:  rgb(245, 163, 11) !important;
+}
+
+/* Change color of icon of the Dialog */
+.sapMDialog .sapMDialogIcon {
+    color: white !important;  
+}
+
+/* Change style of Navigation Buttons */
+.navButtonStyle  .sapMBtnInner{
+    color: white !important;
+    background-color: rgb(245, 163, 11);
+}
