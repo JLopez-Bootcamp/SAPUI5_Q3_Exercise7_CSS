@@ -1,0 +1,26 @@
+<mvc:View controllerName="com.training.exercise7.controller.SecondView"
+    xmlns:mvc="sap.ui.core.mvc"
+    xmlns="sap.m"
+    xmlns:layout="sap.ui.layout">
+    <Page id="pageSecond" title="{i18n>title}" showHeader="true" >
+    <customHeader>
+        <OverflowToolbar id="headerToolbarSecond" class="headerStyle">
+            <Title id="titleHeaderSecond" text="{i18n>secondViewTitle}"/>
+        </OverflowToolbar>
+    </customHeader>
+
+    <VBox id="vboxSecondView" width="100%" height="100%" class="vboxStyle" alignItems="Center" justifyContent="Center">
+        <Text id="textContentSecond" text="{i18n>welcomeText2}" class="welcomeStyle"/>
+        <layout:HorizontalLayout id="hLayoutSecond"></layout:HorizontalLayout>
+        <Button id="navigateButtonSecond" text="{i18n>navigateBtnText2}" press="onNavigateSecond" class="navButtonStyle"/>
+    </VBox>
+
+    <footer>
+         <OverflowToolbar id="footerBarSecond" class="footerStyle">
+            <ToolbarSpacer id="toolbarFooterSecond"/>
+            <Button id="cancelButtonSecond" text="{i18n>cancelBtnText}" press="onCancelSecond"/>
+            <Button id="submitButtonSecond" text="{i18n>submitBtnText}" press="onSubmitSecond"/>
+        </OverflowToolbar>
+    </footer>
+    </Page>
+</mvc:View>
