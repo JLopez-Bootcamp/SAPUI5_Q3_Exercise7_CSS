@@ -1,0 +1,23 @@
+<mvc:View xmlns:layout="sap.ui.layout" xmlns:mvc="sap.ui.core.mvc" xmlns="sap.m" controllerName="com.training.exercise7.controller.MainView">
+    <Page id="page" title="{i18n>title}" showHeader="true">
+    <customHeader>
+        <OverflowToolbar id="headerToolbar" class="headerStyle">
+            <Title id="titleHeader" text="{i18n>mainViewTitle}"/>
+        </OverflowToolbar>
+    </customHeader>
+
+    <VBox id="vboxMainView" width="100%" height="100%" class="vboxStyle" alignItems="Center" justifyContent="Center">
+        <Text id="textContent" text="{i18n>welcomeText}" class="welcomeStyle"/>
+        <layout:HorizontalLayout id="hLayout"></layout:HorizontalLayout>
+        <Button id="navigateButton" text="{i18n>navigateBtnText}" press="onNavigate" class="navButtonStyle"/>
+    </VBox>
+
+    <footer>
+        <OverflowToolbar id="footerBar" class="footerStyle">
+            <ToolbarSpacer id="toolbarFooter"/>
+            <Button id="cancelButton" text="{i18n>cancelBtnText}" press="onCancel"/>
+            <Button id="submitButton" text="{i18n>submitBtnText}" press="onSubmit"/>
+        </OverflowToolbar>
+    </footer>
+    </Page>
+</mvc:View>
